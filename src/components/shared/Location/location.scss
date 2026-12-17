@@ -1,0 +1,155 @@
+.location-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 12.5%;
+  min-width: 100%;
+  position: relative;
+  .left-side {
+    width:42.5%;
+    h6 {
+      font-size: max(24px, 2.4vw);
+      font-weight: 400;
+    }
+    h1 {
+      font-size: max(24px, 2.4vw);
+      font-weight: 700;
+    }
+    p {
+      font-size: max(13px, 1vw);
+      margin: 20px 0 30px 0;
+      line-height: 1.4;
+      font-weight: 400;
+      word-spacing: 0.2rem;
+    }
+  }
+  .btn-one {
+    margin-bottom: 3%;
+    font-size: max(14px, 1vw);
+    padding: max(8px, 0.9vw) max(15px, 1.7vw);
+    font-weight: 500;
+  }
+  .buttons-location {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    .btn {
+      padding: max(8px, 0.9vw) max(15px, 1.7vw);
+      font-size: max(14px, 1vw);
+    }
+  }
+  .btn-two {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: max(25px, 2vw);
+    padding: max(8px, 0.9vw) max(15px, 1.7vw);
+    border: 1px solid #cacaca;
+    font-size: max(14px, 1vw);
+    background-color: transparent;
+    svg {
+      font-size: max(10px, 0.9vw);
+      color: var(--main-color);
+    }
+  }
+}
+  .location-container .right-side {
+    position: relative;
+    width:50%;
+    .imagee1 {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 85%;
+      content: url("../../../assets/first-page/freepik--background-complete--inject-65.png");
+    }
+    .image2 {
+      position: absolute;
+      bottom: 0;
+      right: 14%;
+      width:50%;
+      z-index: 1;
+      content: url("../../../assets/first-page//freepik--Character--inject-65.png");
+    }
+    .image3 {
+      position: absolute;
+      bottom: 0;
+      right:0;
+      width:15%;
+      z-index: 2;
+      content: url("../../../assets/first-page/freepik--Backpack--inject-65.png");
+    }
+    .image4 {
+      position: absolute;
+      bottom:0;
+      left: 17%;
+      width:25%;
+      content: url("../../../assets/first-page/freepik--Rock--inject-65.png");
+    }
+    .image5 {
+      position: absolute;
+      bottom:0;
+      right: 32%;
+      width: 10%;
+      z-index: 2;
+      content: url("../../../assets/first-page/freepik--water-bottle--inject-65.png");
+    }
+    .image6 {
+      position: absolute;
+      bottom:0;
+      left:13%;
+      width:7%;
+      content: url("../../../assets/first-page/freepik--Plant--inject-65.svg");
+    }
+    .image7 {
+      position: absolute;
+      bottom: 42%;
+      right: 6%;
+      width: 70%;
+      z-index: 0;
+      content: url("../../../assets/first-page/freepik--Mountains--inject-65.png");
+    }
+  }
+
+@media (max-width:1250px) {
+  .location-container{
+    padding: 0 7.5%;
+  }
+}
+
+@media (max-width:1000px) {
+  .location-container{
+    padding: 0 2.5%;
+    .left-side{
+      width: 100%;
+      margin-bottom: max(150px,17vw);
+      text-align: center;
+      padding:0 3.5%;
+    }
+    .right-side{
+      width: 400px;
+      max-height: 100%;
+      padding:45px 0 55px;
+      margin:0 auto max(25px, 2.5vw);
+      .imagee1{
+        top: -90%;
+        right: 0;
+      }
+      .image7{
+        top: -20%;
+      }
+    }
+  
+    .buttons-location{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn-one{
+      display: flex;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+  }
+}

@@ -1,0 +1,185 @@
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2%;
+  padding: max(3px,.5vw) 5%;
+  z-index: 20;
+  .box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    .border {
+      width: 1px;
+      height: 25px;
+      background-color: rgb(146, 139, 139);
+      margin-left: 20px;
+    }
+    .icons {
+      display: flex;
+      align-items: center;
+      color: #fff;
+      font-size: 27px;
+      margin-left: 15px;
+    }
+    .arrow {
+      display: flex;
+      align-items: center;
+      color: #fff;
+    }
+  }
+  .icon-navbar{
+    display: flex;
+    align-items: center;
+  }
+  .nav-logo {
+    width: max(100px, 12vw);
+    content: url("../../../assets/nav/Group\ 40810.png");
+    
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: max(12px, 1vw);
+  }
+  .features-link{
+    &:hover{
+        .megamenu-four{
+          display: flex;
+        }
+      }
+  }
+  .resources-link{
+    &:hover{
+      .megamenu-four{
+        display: flex;
+      }
+    }
+  }
+  .apps-link{
+    &:hover{
+      .megamenu-apps{
+        display: flex;
+      }
+    }
+  }
+  .nav2-link {
+    font-size: max(10px, 0.75vw);
+    padding: 20px 10px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    gap: 6px;
+    svg{
+        font-size: 15px;
+    }
+  }
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    .nav-icoon {
+      display: flex;
+      align-items: center;
+      margin-top: 5px;
+      color: #fff;
+      font-size: 18px;
+    }
+    .first-button {
+      color: #fff;
+      font-size: max(12px, 1vw);
+    }
+    .btn {
+      font-size: max(12px, 1vw);
+    }
+  }
+  .menu-button{
+    display: none;
+    color: #333;
+    background: none;
+    border: none;
+    font-size:max(20px,3vw);
+    cursor: pointer;
+  }
+  .mobile-nav{
+    display: flex;
+  }
+}
+
+.nav-scroll{
+  background-color: #fff;
+  margin-top: 0px;
+  box-shadow: rgba(50, 50, 93, 0.1) 0px 3px 6px -2px, rgba(0, 0, 0, 0.1) 0px 2px 5px -3px;
+  .nav2-link{
+    color: #222;
+  }
+  .box{
+    svg{
+      color: #222;
+    }
+    .nav-logo{
+      content: url('../../../assets/first-page/Group\ 40701.png');
+    }
+  }
+  .nav-right{
+    svg{
+      color: #222;
+    }
+    .first-button{
+      color: #222;
+    }
+  }
+  .features-link{
+    .megamenu-four{
+      top: 3.6rem;
+    }
+  }
+  .features-link{
+    .megamenu-four{
+      top: 3.6rem;
+    }
+  }
+  .apps-link{
+    .megamenu-apps{
+      top: 3.6rem;
+    }
+  }
+  .resources-link{
+    .megamenu-four{
+      top: 3.6rem;
+    }
+  }
+
+}
+
+
+@media (max-width:1024px) {
+  nav{
+    padding: 10px 15px;
+    .nav-scroll{
+      background-color: none;
+    }
+    .menu-button{
+      display: flex;
+    }
+    .border{
+      display: none;
+    }
+    .icon-navbar{
+      display: none;
+    }
+    .nav-links{
+      display: none;
+    }
+    .nav-right{
+      display: none;
+    }
+}
+}

@@ -1,0 +1,56 @@
+.nav-megamenu2 {
+  max-width: 20%;
+  position: absolute;
+  top: 1.95vw;
+  right: 19vw;
+  font-size: 10px;
+  background-color: var(--white-color);
+  border-radius: 15px;
+  display: none;
+  padding: 4px 15px 20px;
+  flex-direction: column;
+  align-items: center;
+  z-index: 3000;
+  border: 1px solid #7a7878;
+  .circle {
+    position: relative;
+    max-width: 41%;
+    margin-top: 12px;
+    content: url("../../../assets/nav/Rectangle\ 3763.png");
+  }
+  // .rectangle{
+  //     max-width: 47%;
+  //     position: relative;
+  //     bottom: 1.98rem;
+  //     content: url('../../../assets/nav/Rectangle\ 3761.png');
+  // }
+  h2 {
+    font-weight: 400;
+    margin-top: 10px;
+  }
+  span{
+    margin: 15px 0;
+  }
+  .btn1 {
+    position: absolute;
+    margin-top: 50px;
+    padding: 10px 35px;
+    border-radius: 20px;
+    border: none;
+    // border: 1px solid #eb1b1b;
+    outline: 1px solid #ff0000;
+    outline-offset: 3px;
+    background: #fde7e7;
+    color: #eb1b1b;
+    cursor: pointer;
+  }
+  button {
+    background: none;
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: 1px solid rgb(211, 209, 209);
+    border-radius: 50px;
+    font-size: max(8px, 0.8vw);
+    cursor: pointer;
+  }
+}

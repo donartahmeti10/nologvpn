@@ -1,0 +1,148 @@
+.support-container {
+  background: url("../../../assets/home/Polygon22.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 150px 15% 150px;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  position: relative;
+  .bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    content: url("../../../assets/nav/Polygon22.png");
+  }
+  .top-support {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+    span {
+      font-size: max(15px, 2vw);
+      width: 30%;
+      text-align: center;
+      margin-bottom: 10%;
+    }
+  }
+  .wrapper-support {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: max(20px,2.4vw) 0;
+  }
+  .circle {
+    width: max(35px,4vw);
+    height: max(35px,4vw);
+    border-radius: 50%;
+    background: #322b87;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+  }
+  .support-icons {
+    width: max(15px, 1.8vw);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+  }
+  .all-box {
+    display: flex;
+    align-items: center;
+    width: 70%;
+    padding: max(15px,1vw) 0;
+    border-radius: 15px;
+    cursor: pointer;
+    &:hover {
+      background-color: #fff;
+      color: #333;
+      h4,
+      p
+       {
+        color: #222;
+      }
+      .circle {
+        filter: invert(57%) sepia(94%) saturate(343%) hue-rotate(98deg)
+          brightness(95%) contrast(86%);
+      }
+    }
+  }
+  .box-support {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex: 1;
+    h4 {
+      font-size: max(10px, 1vw);
+      margin-bottom: 10px;
+      font-weight: 400;
+    }
+    p {
+      font-size: max(10px, 0.8vw);
+      margin-bottom: 10px;
+      padding: 0 12px;
+      text-align: center;
+    }
+    small {
+      font-size: max(10px, 1vw);
+      color: var(--main-color);
+      margin-bottom: 10px;
+    }
+  }
+  .flex-icon-text {
+    display: flex;
+    align-content: center;
+    gap: max(5px, 0.3vw);
+    svg {
+      display: flex;
+      align-items: center;
+      margin-top: 2px;
+      color: var(--main-color);
+    }
+  }
+  .rec-arrow,
+  .rec-arrow-left,
+  .rec-arrow-right {
+    position: absolute;
+    z-index: 1;
+    box-shadow: none !important;
+    background: var(--main-color) !important;
+    width: max(27.5px, 5vw) !important;
+    height: max(17.5px, 2.7vw) !important;
+    min-width: max(27.5px, 5vw) !important;
+    min-height: max(17.5px, 2.7vw) !important;
+    max-width: max(27.5px, 5vw) !important;
+    max-height: max(17.5px, 2.7vw) !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: max(7.5px, 1vw) !important;
+    border-radius: 50px !important;
+    color: var(--white-color) !important;
+  }
+  .rec-arrow-right {
+    top: max(340px, 32vw);
+    left: max(10px, 84vw);
+  }
+  .rec-arrow-left {
+    top: max(340px, 32vw);
+    left: max(10px, 10vw);
+  }
+}
+
+
+
+@media (max-width:800px) {
+  .support-container .all-box{
+    width: 85%;
+    flex-wrap: wrap;
+  }
+}

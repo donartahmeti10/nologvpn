@@ -1,0 +1,422 @@
+.pricing-container {
+  margin-top: 10%;
+  padding: 0 max(10px, 9vw);
+  position: relative;
+  .arrows {
+    font-size: max(10px, 1vw);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+    gap: 10px;
+    border: 1px solid #989898;
+    background: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin: 5% auto 0;
+    svg {
+      color: var(--main-color);
+    }
+  }
+  .top-pricing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    .btn-one {
+      font-size: max(10px, 0.85vw);
+    }
+    h3 {
+      width: max(170px, 23vw);
+      text-align: center;
+      font-weight: 500;
+      font-size: max(15px, 2vw);
+    }
+    span {
+      width: max(280px, 30vw);
+      line-height: 1.5;
+      text-align: center;
+      font-weight: 300;
+      font-size: max(13px, 1vw);
+    }
+  }
+  .pricing-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: max(10px, 1.2vw) ;
+    gap: max(15px,2vw);
+    span {
+      font-size: max(13px, 1vw);
+      font-weight: 400;
+      color: var(--main-color);
+    }
+    p {
+      font-size: max(13px, 1vw);
+      font-weight: 400;
+      color: #989898;
+    }
+  }
+  .animation, .circle-animation {
+    width: max(30px, 3vw);
+    height: max(8px, 0.6vw);
+    border-radius: 15px;
+    background-color: #c7cac7;
+  }
+
+  .circle-animation {
+    position: absolute;
+    right: 50.5%;
+    top: 24%;
+    width: max(15px, 1.2vw);
+    height: max(15px, 1.2vw);
+    border-radius: 50%;
+    background-color:var(--main-color);
+  }
+  .boxes-pricing {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .main {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin: max(15px, 3vw) 0 max(10px, 1vw);
+    &:hover .bg {
+      width: calc(80% - max(10px, 1.25vw));
+      height: calc(90% - max(10px, 1.25vw));
+      bottom: max(10px, 1.25vw);
+    }
+    &:hover{
+      .image-background{
+        display: flex;
+      }
+      .flex-pricing, .background h2,h3,h6,  .second-item p{
+        color: #fff;
+        z-index: 1;
+      }
+      .icon4,
+      .icon1,
+      .icon3,
+      .icon5,
+      .icon6,
+      .icon7,
+      .icon8,
+      .icon13,
+      .icon14{
+        filter: invert(100%);
+      }
+    }
+  }
+  .bg {
+    transition: 0.5s ease-in-out;
+    -webkit-transition: 0.5s ease-in-out;
+    position: absolute;
+    right: 2%;
+    bottom: 3%;
+    width: 100%;
+    height: 95%;
+    border-radius: 30px;
+    background: #cfefdf;
+  }
+  .bg-middle {
+    transition: 0.5s ease-in-out;
+    -webkit-transition: 0.5s ease-in-out;
+    position: absolute;
+    right: 2%;
+    bottom: 3%;
+    width: 100%;
+    height: 95%;
+    border-radius: 30px;
+    background: #cfefdf;
+  }
+  .background {
+    background-color: #fff;
+    position: relative;
+    border-radius: 30px;
+    padding: max(10px,1vw) max(3px,1.5vw) max(10px,3.5vw) ;
+    margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    z-index: 5;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 3px 2.6px;
+    h3 {
+      font-size: max(15px, 1.3vw);
+      font-weight: 500;
+      padding-top: 10px 0;
+    }
+    h2 {
+      font-size: max(15px, 1.3vw);
+      font-weight: 500;
+    }
+    h6 {
+      font-size: max(13px, 1.5vw);
+      font-weight: 500;
+      margin-bottom: 7%;
+    }
+  }
+  .image-background{
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: url('../../../assets/first-page2/Mask\ Group\ 26.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+  }
+  .item-start {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .icon {
+    position: absolute;
+    left: max(40px, 4vw);
+    top: max(30px, 2.3vw);
+    width: max(20px, 2vw);
+    content: url("../../../assets/pricing/Group\ 8.png");
+  }
+  .title-icon {
+    position: absolute;
+    left: max(20px, 1.5vw);
+    top: max(10px, 1vw);
+    width: max(55px, 4.5vw);
+    content: url("../../../assets/pricing/upgrade\ illustration-couple.png");
+  }
+  .second-item {
+    margin: 10px 0 15% 10px;
+    p {
+      font-size: max(15px, 0.95vw);
+    }
+  }
+  .flex-pricing {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .pricing1 {
+    margin-bottom: 6px;
+  }
+  .pricing2 {
+    margin-bottom: 15px;
+    p {
+      font-size: max(13px, 1vw);
+      font-weight: 300;
+    }
+  }
+  .pricing3 {
+    margin-bottom: 50%;
+    p {
+      font-size: max(13px, 1vw);
+      font-weight: 300;
+    }
+  }
+  .icons4 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Icon\ ionic-md-speedometer.png");
+  }
+  .icons5 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Icon\ ionic-ios-key.png");
+  }
+  .icons6 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Icon\ metro-blocked.png");
+  }
+  .icons7 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Layer\ 82.png");
+  }
+  .icons8 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/61328234716276482493764.png");
+  }
+  .icon1 {
+    width: 12px;
+    height: 12px;
+    content: url("../../../assets/pricing/Layer_111.png");
+  }
+  .icon3 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/78533091516007745751.png");
+  }
+  .iconss1 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Layer_122.png");
+  }
+  .iconss3 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Layer_x0020_1.png");
+  }
+  .icon4 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Icon\ ionic-md-speedometer1.png");
+  }
+  .icon5 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Icon\ ionic-ios-key1.png");
+  }
+  .icon6 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Icon\ metro-blocked1.png");
+  }
+  .icon7 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Layer\ 821.png");
+  }
+  .icon8 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/613282347162764824937641.png");
+  }
+  .icon9 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Layer_11.png");
+  }
+  .icon10 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/1495824012162765844537731.png");
+  }
+  .icon13 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/Layer_13.png");
+  }
+  .icon14 {
+    width: max(10px, 1vw);
+    height: max(10px, 0.9vw);
+    content: url("../../../assets/pricing/149582401216276584453773.png");
+  }
+
+  .background .btn {
+    position: absolute;
+    bottom: -3%;
+    left: 25%;
+    font-size: max(10px, 0.8vw);
+  }
+  .item-start1 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .iconn1 {
+    position: absolute;
+    left: max(50px, 2vw);
+    top: max(20px, 1.6vw);
+    width: max(30px, 3vw);
+    content: url("../../../assets/pricing/upgrade\ illustration-family.png");
+  }
+  .flex-pricing1 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .pricing4 {
+    margin-bottom: 20%;
+    p {
+      font-size: max(13px, 1vw);
+      font-weight: 300;
+    }
+  }
+}
+@media (max-width: 1374px) {
+  .pricing-container .circle-animation{
+  position: absolute;
+  top: max(198px,15.7vw);
+  }
+}
+@media (max-width: 1200px) {
+  .pricing-container .circle-animation{
+  position: absolute;
+  top: max(180px,16.3vw);
+  }
+}
+
+@media (max-width: 1140px) {
+  .pricing-container .main {
+    width: 30%;
+  }
+  .pricing-container .background1 {
+    width: 30%;
+  }
+  .bg1 {
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  .pricing-container .main {
+    width: 35%;
+  }
+  .pricing-container .background1 {
+    width: 35%;
+
+  }
+  .pricing-container .icon {
+    left: 29%;
+    top: 5%;
+  }
+  .pricing-container .title-icon {
+    left: 13%;
+    top: 2%;
+  }
+  .pricing-container .circle-animation{
+    position: absolute;
+    top: max(163px,18vw);
+    }
+ 
+}
+@media (max-width: 780px) {
+  .pricing-container .iconn1 {
+    top: 6%;
+    left: 20%;
+  }
+  .pricing-container .circle-animation{
+    position: absolute;
+    top: max(163px,18vw);
+    }
+}
+@media (max-width:700px) {
+  .pricing-container .main {
+    width: max(250px,45vw);
+  }
+  .pricing-container .background1 {
+    width: max(250px,45vw);
+    margin-bottom: 4%;
+  }
+  .pricing-container .background1 .btn{
+    position: absolute;
+    left: max(80px,16vw);
+  }
+  .pricing-container .background .btn{
+    position: absolute;
+    left: max(80px,16vw);
+  }
+  .pricing-container .background11 .btn{
+    position: absolute;
+    left: max(80px,16vw);
+  }
+}

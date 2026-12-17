@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap");
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+html {
+  height: 100%;
+}
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  line-height: 1.5;
+}
+p {
+  line-height: 1.5;
+}
+button {
+  cursor: pointer;
+}
+input {
+  outline: none;
+}
+
+:root {
+  --main-color: #1bc16e;
+  --white-color: #ffffff;
+  --dark-color: #1f0326;
+  --other-color: #e7f9f0;
+  --grey-color: #a2a2a2;
+}
+body.theme-red{
+  --main-color: #2961F7;
+}
+
+body.theme-blue{
+  --main-color: #7F038D;
+}
+
+body.theme-green{
+  --main-color: #00ffff;
+}
+
+.dark-mode {
+  background-color: #0b0745;
+  color: #fff;
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  small,
+  span,
+  .btn-two {
+    color: #fff;
+  }
+  .nav-scroll,
+  .pricing-container .bg1 {
+    background-color: #0b0745;
+    color: #fff;
+  }
+  .nav-scroll .nav2-link,
+  .nav-scroll .box svg,
+  .nav-scroll .nav-right svg,
+  .nav-scroll .nav-right .first-button,
+  .pricing-container .arrows,
+  .mega-top .servers .view1 h4,
+  .mega-top .features .view h4,
+  .testimonials .right-side-testimonials svg,
+  .megamenu-apps .link-apps,
+  .megamenu-apps .left .view h4,
+  .nav-megamenu button,
+  .nav-megamenu2 button {
+    color: #fff;
+  }
+  .nav-scroll .box .nav-logo {
+    content: url("../src/assets/nav/Group\ 40810.png");
+  }
+  .pricing-container .background {
+    background-color: #32406f;
+    color: #333;
+  }
+  .pricing-container .bg {
+    background-color: #0c1a49;
+  }
+  .featuress-container .featuress-icon,
+  .appss-container .line-company,
+  .pricing-container .icon1,
+  .pricing-container .icon3,
+  .pricing-container .icon4,
+  .pricing-container .icon5,
+  .pricing-container .icon6,
+  .pricing-container .icon7,
+  .pricing-container .icon8,
+  .pricing-container .icon13,
+  .pricing-container .icon14,
+  .mobile-nav .sidebar .logo-container,
+  .mobile-nav .sidebar .inner-sidebar-link,
+  .mobile-nav .sidebar .sidebar-auth .first-button,
+  .mobile-nav .sidebar .sidebar-auth svg {
+    filter: invert(100%);
+  }
+  .megamenu-four,
+  .megamenu-apps,
+  .mobile-nav .sidebar,
+  .nav-megamenu,
+  .nav-megamenu2,
+  .nav-megamenu3 {
+    background-color: #0b0745;
+  }
+  .mega-top .features .mega-map .mega-items .circle,
+  .megamenu-apps .circle,
+  .mobile-nav .sidebar .circle {
+    background-color: #1b174f;
+  }
+  .mega-top .features h5,
+  .mega-top .servers h5,
+  .megamenu-apps .left .all-apps h5,
+  .megamenu-apps .right h6 {
+    color: #6c698e;
+  }
+  .testimonials .right-side-testimonials {
+    background-color: #0f0d52;
+  }
+  .btn-one {
+    background:#0C1A49;
+  }
+}
+
+.btn {
+  width: fit-content;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--main-color);
+  color: #fff;
+  font-size: max(10px, 0.85vw);
+  padding: max(7px, 0.7vw) max(15px, 2.4vw);
+  border-radius: max(25px, 2vw);
+  border: none;
+}
+.btn-one {
+  width: fit-content;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7f9f0;
+  color: var(--main-color);
+  font-size: max(10px, 0.85vw);
+  padding: max(7px, 0.7vw) max(15px, 2.4vw);
+  border-radius: max(25px, 2vw);
+  border: none;
+}
+

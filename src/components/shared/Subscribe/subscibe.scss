@@ -1,0 +1,76 @@
+.subscribe{
+    position: relative;
+    padding:max(65px, 6.5%) 7.5% max(50px, 5%);
+    margin: max(5%, 50px) 0 0;
+    color:#fff;
+    text-align: center;
+    @media(max-width:500px){
+        padding:55px 5%;
+    }
+    .bg-subscribe{
+        position: absolute;
+        background:url('../../../assets/footer/Mask\ Group\ 40.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 100%;
+        top:0;
+        left:0;
+        z-index: -1;
+    }
+    .top-subscribe{
+        z-index: 2;
+        overflow: auto;
+    }
+    h1{
+        font-size: max(15px, 2vw);
+        font-weight: 400;
+    }
+    .email-container{
+        display: flex;
+        align-items: center;
+        background: #fff;
+        width: 45%;
+        border-radius: max(25px, 2vw);
+        margin:25px auto 0;
+        @media(max-width:1200px){
+            width: 350px;
+            max-width: 100%;
+        }
+    }
+    span{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: max(14.5px, 1.15vw);
+        margin:0 max(5px, 0.35vw) 0 max(2vw, 15px);
+        color: #8D8D8E;
+    }
+    input{
+        border:0;
+        padding:0 max(4.5px, 0.25vw)0;
+        background: none;
+        flex: 1;
+        height: max(40px, 3vw);
+        font-size: max(10px, 0.8vw);
+        &::placeholder{
+            color:#8D8D8E;
+        }
+        &:focus{
+            outline: none;
+        }
+    }
+    .btn{
+        height: max(35px, 2.7vw); 
+        background: var(--main-color);
+        border:0;
+        color:#fff;
+        font-size: max(10px, 0.85vw);
+        border-radius:30px;
+        margin-right: 2px;
+        @media(max-width:500px){
+           padding:0 15px;
+        }
+    }
+}

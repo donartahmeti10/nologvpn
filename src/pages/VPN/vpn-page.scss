@@ -1,0 +1,17 @@
+.vpn-page{
+    nav .nav2-link{
+        color: #222;
+    }
+    nav{
+        svg{
+            color: #222;
+        }
+    }
+    nav .nav-right .first-button{
+        color: #222;
+    }
+    nav .nav-logo{
+        width: max(80px,12vw);
+        content: url('../../assets/resources/Group\ 40701.png');
+    }
+}

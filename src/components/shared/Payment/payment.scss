@@ -1,0 +1,146 @@
+.payment-container {
+  position: relative;
+  width: 100%;
+  margin: max(80px,15vw) 0 max(150px,30vw) 0;
+  .scroll1 {
+    width: max(300px, 99.4vw);
+    height: max(120px,25vw);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    content: url("../../../assets/first-page2/Scroll\ Group\ 11.png");
+    z-index: 1;
+  }
+  .scroll2 {
+    width: max(300px, 99.4vw);
+    height: max(120px,25vw);
+    position: absolute;
+    top: max(-50px,-2.2vw);
+    content: url("../../../assets/first-page2//Scroll\ Group\ 12.png");
+    z-index: 0;
+  }
+  .vpn-trial{
+    position: absolute;
+    z-index: 10;
+  }
+  .circle-payment1 {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    left: max(100px,45.5vw);
+    top: max(-170px,-5.5vw);
+    width: max(30px, 9.5vw);
+    height: max(30px, 9.5vw);
+    border-radius: 50%;
+    z-index: 1;
+    background-color: #3152b1;
+
+    p {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      position: absolute;
+      width: max(5px, 1vw);
+      top: 5%;
+      left: max(0px,4vw);
+      color: #fff;
+      font-size: max(5px, 1vw);
+      font-weight: 300;
+    }
+    strong {
+      font-size: max(6px, 1.8vw);
+      font-weight: 500;
+    }
+  }
+  .circle-payment2 {
+    width: max(30px, 10.5vw);
+    height: max(30px, 10.5vw);
+    position: absolute;
+    left: max(10px,45vw);
+    top: max(-120px,-6vw);
+    border-radius: 50%;
+    border: max(0.2px,0.17vw) solid #fff;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    span {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      position: absolute;
+      width: max(10px, 10vw);
+      bottom: 25%;
+      left:max(0px,0.1vw);
+      color: #fff;
+      font-size: max(4px, 0.80vw);
+      font-weight: 300;
+    }
+  }
+  .payment-item{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    h2{
+        position: absolute;
+        text-align: center;
+        top: max(5px,6vw);
+        z-index: 1;
+        font-size: max(20px,2vw);
+    }
+    p{
+        position: absolute;
+        text-align: center;
+        top:max(40px,10vw);
+        z-index: 1;
+        width:40%;
+        font-size: max(9px,1.1vw);
+        line-height: 1;
+    }
+    .btn{
+        position: absolute;
+        top: max(80px,17vw);
+        right: max(50px,43vw);
+        z-index: 1;
+        font-size: max(10px,1vw);
+        padding:max(6px, 1vw) max(12px, 2.4vw);
+    }
+  }
+}
+
+
+@media (max-width:700px) {
+  .payment-container .vpn-trial{
+    position: absolute;
+    left: -3%;
+    bottom: 30%;
+    margin-bottom: 3%;
+  }
+  .payment-container .payment-item h2{
+    position: absolute;
+    top: 5%;
+    margin-top: 2%;
+  }
+  .payment-container .payment-item p{
+    width: 100%;
+    position: absolute;
+    top: 16% !important;
+    margin-top: 9%;
+  }
+}
+@media (max-width:400px) {
+  .payment-container .payment-item p{
+    width: 100%;
+    position: absolute;
+    top: 16% !important;
+    margin-top: 9.5%;
+  }
+
+  .payment-container .payment-item p{
+    margin-top: 13%;
+  }
+}

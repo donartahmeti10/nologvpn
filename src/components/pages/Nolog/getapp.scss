@@ -1,0 +1,288 @@
+.getapp-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 max(5px,10vw);
+  min-width: 100%;
+  margin: 10% 0;
+  .left-side1 {
+    width: max(200px,30vw);
+    h6 {
+      width: 80%;
+      font-size: max(10px, 1.7vw);
+      font-weight: 400;
+      margin-bottom: max(7px, 1.5vw);
+    }
+  }
+  .flex-getapp {
+    display: flex;
+    align-items: center;
+    gap: max(7px, 1vw);
+
+    p {
+      font-size: max(6px, 0.9vw);
+      width: 69%;
+      font-weight: 300;
+    }
+  }
+  .icon1-getapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max(30px,4vw);
+    height: max(30px,4vw);
+    border-radius: 50%;
+    background-color: #171e4b;
+    border: 1px dotted #ff6882;
+    margin-bottom: 10px;
+  }
+  .img1-getapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max(15px,1.3vw);
+    content: url("../../../assets/login/Icon\ ionic-md-speedometer.png");
+  }
+  .icon2-getapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max(30px,4vw);
+    height: max(30px,4vw);
+    border-radius: 50%;
+    background-color: #171e4b;
+    border: 1px dotted #d19d22;
+    margin-bottom:10px ;
+  }
+  .img2-getapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max(15px,1.3vw);
+    content: url("../../../assets/login/Icon\ ionic-ios-settings.png");
+  }
+  .icon3-getapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max(30px,4vw);
+    height: max(30px,4vw);
+    border-radius: 50%;
+    background-color: #171e4b;
+    border: 1px dotted #4e56fe;
+    margin-bottom: 10px;
+  }
+  .img3-getapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: max(15px,1.3vw);
+    content: url("../../../assets/login/Icon\ awesome-database.png");
+  }
+  .buttons-getapp{
+display: flex;
+flex-wrap: wrap;
+gap: max(20px,3vw);
+margin-top: max(5px,1vw);
+  }
+  .btn {
+    padding: max(4px, 0.9vw) max(10px, 1.7vw);
+    font-size: max(4px, 0.8vw);
+  }
+  .btn-getapp {
+    padding: max(4px, 0.9vw) max(10px, 2.2vw);
+    font-size: max(4px, 0.8vw);
+    border: 1px solid #fff;
+    background: none;
+    color: #fff;
+    border-radius: 30px;
+  }
+  .right-side1 {
+    position: relative;
+    min-width: 60%;
+  }
+  
+  .imaages2 {
+    position: absolute;
+    bottom: -20%;
+    right: 22%;
+    width: max(150px, 40vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/02-MacBook\ Pro\ 16-in.-03-Real-Space\ Grey-Left.png");
+  }
+  .imaages3 {
+    position: absolute;
+    bottom: -6%;
+    right: 28%;
+    width: max(70px, 20vw);
+    z-index: 2;
+    content: url("../../../assets/first-page/12-iPhone\ 13-09-Real-Blue-Left.png");
+  }
+  .imaages4 {
+    position: absolute;
+    bottom: -10%;
+    right: 7%;
+    width: max(70px, 22vw);
+    z-index: 3;
+    content: url("../../../assets/first-page/13-iPhone\ 13\ Pro-09-Real-Sierra\ Blue-Left.png");
+  }
+  .imaages5 {
+    position: absolute;
+    top: -35%;
+    right: 40%;
+    width: max(20px, 5vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/Chrome.png");
+  }
+  .imaages6 {
+    position: absolute;
+    top: 5%;
+    right: 44%;
+    width: max(10px, 2.5vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/Android_os.png");
+  }
+  .imaages7 {
+    position: absolute;
+    top: 0;
+    right: 28%;
+    width: max(8px, 4vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/Apple_logo.png");
+  }
+}
+
+@media (max-width: 1000px) {
+  .getapp-container .buttons-location .btn {
+    margin-top: 20%;
+  }
+}
+
+@media (max-width: 800px) {
+  .getapp-container .buttons-location .btn {
+    margin-top: 25%;
+  }
+  .getapp-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+  .right-side1 {
+    margin-top: 45%;
+  }
+  .imaages1 {
+    position: absolute;
+    bottom: 40px !important;
+  }
+  .imaages5 {
+    top: -16rem !important;
+    right: 8rem !important;
+  }
+  .imaages6 {
+    top: -12rem !important;
+    right: 9.5rem !important;
+  }
+  .imaages7 {
+    top: -13rem !important;
+    right: 6rem !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .imaages5 {
+    top: -14rem !important;
+    right: 8rem !important;
+  }
+  .imaages6 {
+    top: -11rem !important;
+    right: 9rem !important;
+  }
+  .imaages7 {
+    top: -12rem !important;
+    right: 6rem !important;
+  }
+}
+@media (max-width: 700px) {
+  .imaages5 {
+    top: -13rem !important;
+    right: 6rem !important;
+  }
+  .imaages6 {
+    top: -10rem !important;
+    right: 8rem !important;
+  }
+  .imaages7 {
+    top: -10rem !important;
+    right: 5rem !important;
+  }
+}
+@media (max-width: 550px) {
+  .imaages5 {
+    top: -12rem !important;
+    right: 5rem !important;
+  }
+  .imaages6 {
+    top: -9.5rem !important;
+    right: 7rem !important;
+  }
+  .imaages7 {
+    top: -9rem !important;
+    right: 4.5rem !important;
+  }
+}
+@media (max-width: 480px) {
+  .imaages5 {
+    top: -11rem !important;
+    right: 5rem !important;
+  }
+  .imaages6 {
+    top: -8.5rem !important;
+    right: 6rem !important;
+  }
+  .imaages7 {
+    top: -8rem !important;
+    right: 4rem !important;
+  }
+  .getapp-container .buttons-location .btn {
+    margin-top: 30%;
+  }
+}
+@media (max-width: 420px) {
+  .imaages5 {
+    top: -9.5rem !important;
+    right: 4.5rem !important;
+  }
+  .imaages6 {
+    top: -7.5rem !important;
+    right: 5.5rem !important;
+  }
+  .imaages7 {
+    top: -7.3rem !important;
+    right: 3.7rem !important;
+  }
+  .getapp-container.buttons-location .btn {
+    margin-top: 30%;
+  }
+}
+@media (max-width: 370px) {
+  .imaages5 {
+    top: -8.5rem !important;
+    right: 4.3rem !important;
+  }
+  .imaages6 {
+    top: -7rem !important;
+    right: 5.5rem !important;
+  }
+  .imaages7 {
+    top: -7rem !important;
+    right: 3.7rem !important;
+  }
+  .getapp-container .buttons-location .btn {
+    margin-top: 30%;
+  }
+}
+@media (max-width: 360px) {
+  .getapp-container .buttons-location .btn {
+    margin-top: 35%;
+  }
+}

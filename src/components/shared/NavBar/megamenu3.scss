@@ -1,0 +1,50 @@
+.nav-megamenu3 {
+  max-width: 18%;
+  position: absolute;
+  top: 1.85vw;
+  right: 3vw;
+  font-size: 10px;
+  background-color: var(--white-color);
+  border-radius: 5px;
+  display: none;
+  padding: 10px 0 0 5px;
+  flex-wrap: wrap;
+  overflow: auto;
+  max-height: 40vh;
+  border: 1px solid #7a7878;
+  z-index: 3000;
+  .megamenu-flag {
+    display: flex;
+    align-items: center;
+    padding: 10px 60px 10px 20px;
+    &:hover {
+      background-color: #375ede;
+      color: #fff;
+    }
+    p {
+      max-width: 90px;
+      font-size: 9px;
+    }
+  }
+  .image-megamenu {
+    max-width: 20px;
+    max-height: 15px;
+    margin-right: 10px;
+    flex: 1;
+  }
+}
+::-webkit-scrollbar {
+  width: 10px;
+  @media (max-width: 1475px) {
+    width: 8px;
+  }
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e2e2;
+  border-radius: 1px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #b7b7b7;
+  border-radius: 1px;
+}

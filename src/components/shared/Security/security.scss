@@ -1,0 +1,86 @@
+.security-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 max(15px,10vw);
+  min-width: 100%;
+  margin-top: 5%;
+  .left-side-security {
+    width:max(250px,37vw);
+    h6 {
+      font-size: max(15px, 1.7vw);
+      font-weight: 400;
+      width: 40%;
+    }
+    p {
+      font-size: max(13px, 1vw);
+      width: 85%;
+      margin: 20px 0 30px 0;
+      line-height: 1.4;
+      font-weight: 400;
+      word-spacing: 0.2rem;
+    }
+  }
+  .btn-one {
+    margin-bottom: 3%;
+    font-size: max(10px, 0.8vw);
+    padding: max(8px, 0.9vw) max(15px, 1.7vw);
+    font-weight: 500;
+  }
+  .buttons-security {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    .btn {
+      padding: max(8px, 0.9vw) max(15px, 1.7vw);
+      font-size: max(10px, 0.8vw);
+    }
+  }
+  .btn-two {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: max(25px, 2vw);
+    padding: max(8px, 0.9vw) max(15px, 1.7vw);
+    border: 1px solid #cacaca;
+    font-size: max(10px, 0.8vw);
+    background-color: transparent;
+    svg {
+      font-size: max(10px, 0.9vw);
+      color: var(--main-color);
+    }
+  }
+
+  .right-side-security {
+    position: relative;
+    width:max(290px,37vw);
+  }
+  .image11 {
+    width: max(250px, 35vw);
+    content: url("../../../assets/first-page2/Secure\ login-rafiki\ \(1\).png");
+  }
+}
+
+@media (max-width: 800px) {
+  .security-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .right-side-security {
+    margin: 10% 10% 0 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .left-side {
+    margin: 5% 0;
+  }
+}
+
+@media (max-width:300px) {
+  .security-container .left-side-security{
+    margin-top: 40px;
+  }
+}
+

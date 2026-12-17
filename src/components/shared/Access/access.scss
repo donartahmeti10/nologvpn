@@ -1,0 +1,73 @@
+.access-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 max(15px,10vw);
+  min-width: 100%;
+  margin: 10% 0;
+  .right-side-access {
+    // width: 45%;
+    width:max(290px,37vw);
+    h6 {
+      font-size: max(18px, 1.7vw);
+      font-weight: 400;
+      width: max(170px,16vw);
+    }
+    p {
+      font-size: max(13px, 1vw);
+      width: 90%;
+      margin: 20px 0 30px 0;
+      line-height: 1.5;
+      font-weight: 400;
+      word-spacing: 0.2rem;
+    }
+  }
+  
+  .btn-one {
+    margin-bottom: 3%;
+    font-size: max(10px, .9vw);
+    padding: max(8px, 0.9vw) max(15px, 1.7vw);
+    font-weight: 500;
+  }
+  .buttons-access {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    .btn {
+      padding: max(8px, 0.9vw) max(15px, 1.7vw);
+      font-size: max(10px, 0.8vw);
+    }
+  }
+  .left-side-access {
+    position: relative;
+    width:max(290px,37vw);
+  }
+  .image12 {
+    position: absolute;
+    width: max(250px, 33vw);
+    content: url("../../../assets/first-page2/laughing-young-people-sitting-couch-smiling-family-watching-tv.png");
+  }
+  .image13 {
+    position: absolute;
+    width: max(250px, 33vw);
+    content: url("../../../assets/first-page2/Mask\ Group\ 38.png");
+  }
+  .image14 {
+    position: absolute;
+    width: max(200px, 25vw);
+    top: max(20px,6vw);
+    right: max(100px,12vw);
+    content: url("../../../assets/first-page2/12-iPhone\ 13-09-Real-Blue-Left.png");
+  }
+}
+
+@media (max-width: 800px) {
+  .access-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .right-side-access {
+    margin-top: max(250px,35vw);
+  }
+}

@@ -1,0 +1,73 @@
+.nolog-container{
+    position: relative;
+    padding:max(70px,10vw) 0 max(50px,10vw) 0;
+
+    .top-nolog{
+        width: 100%;
+    }
+    .text-nolog{
+        display: flex;
+        flex-direction: column;
+        gap: max(15px,2vw);
+      text-align: center;
+
+      h2{
+        font-size: max(20px,2vw);
+        font-weight: 300;
+        width:max(170px,17vw);
+        line-height: max(25px,3vw);
+        margin: auto;
+      }
+      p{
+        font-size: max(13px,1vw);
+        width:max(250px,35vw);
+        line-height: max(15px,2vw);
+        margin: auto;
+      };
+    }
+    .flex-items-nolog{
+        display: flex;
+        margin: auto;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 0 10%;
+        margin-top: 7%;
+    }
+    .circle-nolog{
+        width: max(30px,4vw);
+        height: max(30px,4vw);
+        border-radius: 50%;
+        background-color: #0E143F;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &:hover .nolog-icon{
+            filter: invert(86%) sepia(32%) saturate(6570%) hue-rotate(94deg) brightness(87%) contrast(79%);
+        }
+    }
+    .nolog-icon{
+        width: max(13px,2vw);
+    }.title-nolog{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: max(15px,1vw);
+        span{
+            font-size: max(10px,1vw);
+        }
+    }
+}
+
+
+
+
+@media (max-width:500px) {
+    .nolog-container .flex-items-nolog{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap:max(50px,12vw);
+    }
+}

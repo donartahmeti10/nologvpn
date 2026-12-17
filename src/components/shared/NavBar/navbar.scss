@@ -1,0 +1,132 @@
+.first-navbar {
+  width: 100%;
+  padding: 4px 0px;
+  .items {
+    display: flex;
+    justify-content: space-around;
+    span {
+      color: var(--grey-color);
+      font-size: max(8px, 0.7vw);
+    }
+    p {
+      font-size: max(8px, 0.75vw);
+      font-weight: 600;
+    }
+  }
+  .icons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    .img {
+      width: 8px;
+      content: url("../../../assets/nav/Icon\ material-location-on.png");
+    }
+    p {
+      margin-left: 5px;
+    }
+    .icon {
+      width: 10px;
+      height: 10px;
+      content: url("../../../assets/nav/Icon\ feather-alert-circle.png");
+      cursor: pointer;
+    }
+  }
+  .country {
+    display: flex;
+    align-items: center;
+    .flag {
+      width: 12px;
+      height: 12px;
+      margin: 0 15px;
+      content: url("../../../assets/nav/Rectangle\ 30041.png");
+    }
+    .icon1 {
+      width: 10px;
+      height: 10px;
+      padding: 0.5px;
+      margin-left: 10px;
+      content: url("../../../assets/nav/Icon\ feather-alert-circle.png");
+      cursor: pointer;
+    }
+    &:hover{
+      .nav-megamenu{
+        display: flex;
+      }
+    }
+  }
+  .server {
+    display: flex;
+    align-items: center;
+    .servericon {
+      width: 10px;
+      height: 10px;
+      margin: 3px -5px;
+      content: url("../../../assets/nav/Icon\ feather-server.png");
+    }
+    span {
+      max-width: 100%;
+      margin: 0 15px 0 15px;
+    }
+    .icon2 {
+      width: 10px;
+      height: 10px;
+      margin-left: 10px;
+      content: url("../../../assets/nav/Icon\ feather-alert-circle.png");
+      cursor: pointer;
+    }
+  }
+  .unlock {
+    display: flex;
+    align-items: center;
+    .unlckimg {
+      width: 10px;
+      height: 10px;
+      margin-right: 8px;
+      content: url("../../../assets/nav/Icon\ feather-unlock.png");
+    }
+    p {
+      margin-left: 10px;
+    }
+    .icon3 {
+      width: 16px;
+      height: 14px;
+      margin-left: 15px;
+      content: url("../../../assets/nav/Icon\ feather-alert-triangle.png");
+      cursor: pointer;
+
+    }
+    &:hover{
+      .nav-megamenu2{
+        display: flex;
+      }
+    }
+  }
+  .flags {
+    display: flex;
+    align-items: center;
+    max-width: 100%;
+    cursor: pointer;
+    .eng {
+      width: 13px;
+      height: 13px;
+      margin-right: 5px;
+      content: url("../../../assets/nav/Rectangle\ 3004.png");
+    }
+    svg {
+      width: 13px;
+      margin-left: 3px;
+    }
+    &:hover{
+    .nav-megamenu3{
+      display: flex;
+    }
+  }
+  }
+}
+
+
+@media (max-width:1024px) {
+  .first-navbar{
+  display: none;
+}
+}

@@ -1,0 +1,228 @@
+.appss-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10%;
+  min-width: 100%;
+  margin-top: max(130px,10vw);
+  .left-side1 {
+    width:max(250px,35vw);
+    h6 {
+      width: max(140px,12vw);
+      font-size: max(22px, 1.7vw);
+      font-weight: 400;
+    }
+    p {
+      font-size: max(13px, 1vw);
+      margin: 20px 0 30px 0;
+      font-weight: 400;
+      word-spacing: 0.1rem;
+    }
+    span {
+      font-weight: 500;
+      font-size: max(13px, 0.9vw);
+      color: #a39e9e;
+    }
+  }
+
+  .line-company {
+    display: flex;
+    position: absolute;
+    width: max(170px, 15vw);
+    margin: 15px 0;
+    content: url("../../../assets/first-page/Group\ 1577.png");
+  }
+  .btn-one {
+    margin-bottom: 3%;
+    font-size: max(10px, 0.8vw);
+    padding: max(8px, 0.9vw) max(15px, 1.7vw);
+    font-weight: 500;
+  }
+  .buttons-location {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    .btn {
+      padding: max(8px, 0.9vw) max(15px, 1.7vw);
+      font-size: max(10px, 0.8vw);
+      margin-top: max(60px,5vw);
+    }
+  }
+  .right-side1 {
+    position: relative;
+    width:max(250px,50vw);
+  }
+  .images1 {
+    position: absolute;
+    bottom: 0;
+    right: 29%;
+    width: max(350px, 90vw);
+    content: url("../../../assets/first-page//Scroll\ Group\ 10.png");
+  }
+  .images2 {
+    position: absolute;
+    bottom: -20%;
+    right: 22%;
+    width: max(200px, 40vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/02-MacBook\ Pro\ 16-in.-03-Real-Space\ Grey-Left.png");
+  }
+  .images3 {
+    position: absolute;
+    bottom: -6%;
+    right: 28%;
+    width: max(120px, 20vw);
+    z-index: 2;
+    content: url("../../../assets/first-page/12-iPhone\ 13-09-Real-Blue-Left.png");
+  }
+  .images4 {
+    position: absolute;
+    bottom: -10%;
+    right: 7%;
+    width: max(130px, 22vw);
+    z-index: 3;
+    content: url("../../../assets/first-page/13-iPhone\ 13\ Pro-09-Real-Sierra\ Blue-Left.png");
+  }
+  .images5 {
+    position: absolute;
+    bottom: max(130px,22vw);
+    right: 40%;
+    width: max(30px, 5vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/Chrome.png");
+  }
+  .images6 {
+    position: absolute;
+    bottom:max(100px,16vw);
+    right: 44%;
+    width: max(20px, 2.5vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/Android_os.png");
+  }
+  .images7 {
+    position: absolute;
+    bottom:max(100px,18vw);
+    right: 28%;
+    width: max(25px, 4vw);
+    z-index: 1;
+    content: url("../../../assets/first-page/Apple_logo.png");
+  }
+}
+
+@media (max-width: 800px) {
+  .appss-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+  .right-side1 {
+    margin-top: 45%;
+  }
+  .images1 {
+    position: absolute;
+    bottom: 40px !important;
+  }
+  .images5 {
+    top: -16rem !important;
+    right: 8rem !important;
+  }
+  .images6 {
+    top: -12rem !important;
+    right: 9.5rem !important;
+  }
+  .images7 {
+    top: -13rem !important;
+    right: 6rem !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .images5 {
+    top: -14rem !important;
+    right: 8rem !important;
+  }
+  .images6 {
+    top: -11rem !important;
+    right: 9rem !important;
+  }
+  .images7 {
+    top: -12rem !important;
+    right: 6rem !important;
+  }
+}
+@media (max-width: 700px) {
+  .images5 {
+    top: -13rem !important;
+    right: 6rem !important;
+  }
+  .images6 {
+    top: -10rem !important;
+    right: 8rem !important;
+  }
+  .images7 {
+    top: -10rem !important;
+    right: 5rem !important;
+  }
+}
+@media (max-width: 550px) {
+  .images5 {
+    top: -12rem !important;
+    right: 5rem !important;
+  }
+  .images6 {
+    top: -9.5rem !important;
+    right: 7rem !important;
+  }
+  .images7 {
+    top: -9rem !important;
+    right: 4.5rem !important;
+  }
+}
+@media (max-width: 480px) {
+  .images5 {
+    top: -12rem !important;
+    right: 6rem !important;
+  }
+  .images6 {
+    top: -9rem !important;
+    right: 6.5rem !important;
+  }
+  .images7 {
+    top: -9.5rem !important;
+    right: 4rem !important;
+  }
+}
+@media (max-width: 420px) {
+    .images5 {
+      top: -11.5rem !important;
+      right: 6rem !important;
+    }
+    .images6 {
+      top: -8.5rem !important;
+      right: 6.5rem !important;
+    }
+    .images7 {
+      top: -9.5rem !important;
+      right: 4rem !important;
+    }
+
+  }
+  @media (max-width: 370px) {
+    .images5 {
+      top: -11.5rem !important;
+      right: 6rem !important;
+    }
+    .images6 {
+      top: -8.5rem !important;
+      right: 6.5rem !important;
+    }
+    .images7 {
+      top: -9.5rem !important;
+      right: 3.7rem !important;
+    }
+
+  }
+@media (max-width: 360px) {
+
+  }
